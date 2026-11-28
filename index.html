@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inscription à la formation HTML5, CSS3 et JavaScript de 5G CODEX.">
+  <title>Inscription | Formation 5G CODEX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="5G CODEX - Accueil">
+      <span class="brand-mark">5G</span>
+      <span class="brand-name">5G <b>CODEX</b></span>
+    </a>
+    <a class="header-link" href="#inscription">S'inscrire</a>
+  </header>
+
+  <main id="accueil">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">5G CODEX • Formation pratique</p>
+        <h1>Apprends à créer<br><span>des sites web</span></h1>
+        <p class="hero-text">Inscris-toi à notre formation en HTML5, CSS3 et JavaScript, et donne vie à tes idées sur le web.</p>
+        <div class="tech-tags" aria-label="Technologies enseignées">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        </div>
+      </div>
+      <div class="schedule-card">
+        <p class="schedule-label">Début de la formation</p>
+        <h2>Samedi 5 décembre 2026</h2>
+        <p class="schedule-time">13h00 – 16h00</p>
+        <div class="schedule-divider"></div>
+        <p class="schedule-label">Dernière séance</p>
+        <h2>Samedi 16 janvier 2027</h2>
+        <p class="schedule-note">Chaque samedi, sauf le 19 décembre 2026</p>
+      </div>
+    </section>
+
+    <section class="form-section" id="inscription">
+      <div class="section-heading">
+        <p class="eyebrow">Rejoins-nous</p>
+        <h2>Formulaire d'inscription</h2>
+        <p>Remplis les champs ci-dessous avec des informations exactes.</p>
+      </div>
+
+      <form id="registrationForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullname">Nom complet <span>*</span></label>
+            <input id="fullname" name="fullname" type="text" placeholder="Ex. Exaucé Kaboto" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Numéro de téléphone / WhatsApp <span>*</span></label>
+            <input id="phone" name="phone" type="tel" placeholder="Ex. +243 900 000 000" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="email">Adresse e-mail</label>
+            <input id="email" name="email" type="email" placeholder="Ex. nom@email.com" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="age">Âge</label>
+            <input id="age" name="age" type="number" min="10" max="100" placeholder="Ton âge">
+          </div>
+          <div class="field">
+            <label for="level">Niveau en développement web <span>*</span></label>
+            <select id="level" name="level" required>
+              <option value="">Choisir ton niveau</option>
+              <option>Débutant(e)</option>
+              <option>Quelques notions</option>
+              <option>Intermédiaire</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="device">Matériel disponible</label>
+            <select id="device" name="device">
+              <option value="">Choisir une option</option>
+              <option>Ordinateur portable</option>
+              <option>Ordinateur de bureau</option>
+              <option>Téléphone uniquement</option>
+              <option>Pas encore de matériel</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="location">Commune / quartier</label>
+            <input id="location" name="location" type="text" placeholder="Ex. Lingwala, Kinshasa" autocomplete="address-level2">
+          </div>
+          <div class="field full">
+            <label for="motivation">Pourquoi souhaites-tu suivre cette formation ?</label>
+            <textarea id="motivation" name="motivation" rows="4" placeholder="Écris quelques mots (facultatif)"></textarea>
+          </div>
+        </div>
+
+        <div class="consent-box">
+          <label class="consent-label">
+            <input id="consent" type="checkbox" required>
+            <span>J'accepte de participer à la formation et autorise l'envoi des informations ci-dessus à 5G CODEX via WhatsApp pour traiter mon inscription. <b>*</b></span>
+          </label>
+        </div>
+
+        <button class="submit-button" type="submit">Accepter et s'inscrire <span aria-hidden="true">↗</span></button>
+        <p class="form-help">Après validation, WhatsApp s'ouvrira avec ton message d'inscription. Tu devras appuyer sur « Envoyer » dans WhatsApp.</p>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="contact-strip">
+      <div>
+        <p class="eyebrow">Une question ?</p>
+        <h2>Contacte 5G CODEX</h2>
+      </div>
+      <div class="contact-links">
+        <a href="https://wa.me/243995399849" target="_blank" rel="noopener">WhatsApp : +243 995 399 849</a>
+        <a href="mailto:Codexg04@gmail.com">Codexg04@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#accueil">5G <b>CODEX</b></a>
+    <p>Formation pratique • Apprendre • Coder • Innover</p>
+    <p class="slogan">« Rien ne résiste à la discipline et au travail acharné. »</p>
+    <p class="copyright">© <span id="year"></span> 5G CODEX. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
